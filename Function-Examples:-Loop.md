@@ -9,13 +9,13 @@ Functions that loop until a counter reaches 0.
 
 :func main
 execute if :tvar counter matches ..0 run tellraw @a "Counter has reached 0"
-execute if :tvar counter matches 1.. run function loop:counter_above
+execute if :tvar counter matches 1.. run :call counter_above
 :endfunc
 
 :func counter_above
 tellraw @a "Counter is 1 or higher"
 :var counter -= 1
-function loop:main
+:call main
 :endfunc
 ```
 
