@@ -3,7 +3,7 @@
 ```databind
 # Create an objective points and set everyone's score to 100
 :obj points dummy
-:obj points @a = 100
+:sobj points @a = 100
 ```
 
 ## Transpiled
