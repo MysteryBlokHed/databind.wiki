@@ -5,7 +5,7 @@ Functions that loop until a counter reaches 0.
 `loop_example/data/loop/functions/load.databind`
 
 ```databind
-:var counter = 5
+:var counter .= 5
 
 :func main
 execute if :tvar counter matches ..0 run tellraw @a "Counter has reached 0"
@@ -24,6 +24,7 @@ function loop:main
 `loop_example.databind/data/loop/functions/load.mcfunction`
 
 ```mcfunction
+scoreboard objectives add counter dummy
 scoreboard players set --databind counter 5
 ```
 
