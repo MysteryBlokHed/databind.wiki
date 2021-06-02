@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Syntax]]
 - [[Databind CLI]]
+- [[Config File]]
 - Examples
   - [[Variable Examples]]
     - [[Create, Modify and Test|Variable Examples: Create, Modify and Test]]
