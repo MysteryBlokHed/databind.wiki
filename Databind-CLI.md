@@ -16,9 +16,6 @@ be generated in an unexpected place if an invalid folder is passed.
 To transpile a single file, run `cargo run -- file.databind`. A file called
 `databind-out.mcfunction` will be generated. To transpile a datapack folder,
 run `cargo run -- path/to/datapack`.  
-**Note: Currently, if you leave a trailing slash in the path (eg. `/path/to/datapack/`),
-databind will output to a folder inside called `.databind` instead of a folder
-called `datapack.databind`.**
 
 ### With an .exe
 
