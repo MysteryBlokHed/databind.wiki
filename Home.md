@@ -1,3 +1,1 @@
-Welcome to the Databind Wiki!
-
-View the sidebar for syntax and examples.
+The Databind wiki is no longer used in favour of the Sphinx documentation.
