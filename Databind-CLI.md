@@ -17,7 +17,10 @@ To transpile a single file, run `cargo run -- file.databind`. A file called
 `databind-out.mcfunction` will be generated. To transpile a datapack folder,
 run `cargo run -- path/to/datapack`.  
 
-### With an .exe
+### From `cargo install databind`
 
-Running Databind as an .exe is the same as with `cargo run`; just don't include
-the two dashes before passing arguments.
+Running Databind works nearly the same with an installed binary; just remove
+the two dashes (`--`) before the input. For example, to transpile a single file,
+you'd run `databind file.databind`.
+
+More information is available from the CLI help menu (`databind --help`)
